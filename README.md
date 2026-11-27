@@ -1,6 +1,6 @@
 # Hi there 👋 I'm Ouail Zakary
 
-## Computational Physical Chemist | Postdoc @ Aalto University, Finland 🇫🇮
+## Computational Physicist | Postdoc @ Aalto University, Finland 🇫🇮
 
 🔭 **Currently working on**: AI-driven atomistic modeling for industrial materials R&D within the Business Finland project "Materials AI for accelerated industrial R&D" at the Department of Chemistry and Materials Science ([CMAT](https://www.aalto.fi/en/department-of-chemistry-and-materials-science)), Aalto University
 
